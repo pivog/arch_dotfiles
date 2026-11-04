@@ -1,0 +1,1 @@
+-- TODO(hyprvalidate convert): 'windowrulev3' isn't a modeled top-level directive (hyprland.conf line 289)

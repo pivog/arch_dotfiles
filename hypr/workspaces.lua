@@ -1,0 +1,3 @@
+-- TODO(hyprvalidate convert): 'workspace' isn't a modeled top-level directive (hyprland.conf line 3)
+-- TODO(hyprvalidate convert): 'workspace' isn't a modeled top-level directive (hyprland.conf line 4)
+-- TODO(hyprvalidate convert): 'workspace' isn't a modeled top-level directive (hyprland.conf line 5)
