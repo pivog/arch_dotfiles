@@ -1,4 +1,4 @@
-hl.bind("SUPER + A", hl.dsp.exec_cmd("alacritty"))
+hl.bind("SUPER + A", hl.dsp.exec_cmd("ghostty"))
 hl.bind("SUPER + D", hl.dsp.window.close())
 hl.bind("SUPER + H", hl.dsp.focus({
     direction = "l",
@@ -134,3 +134,5 @@ hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), {
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), {
     locked = true,
 })
+
+hl.bind("SUPER + M", hl.dsp.exit())
